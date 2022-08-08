@@ -1,0 +1,1 @@
+![Blockquotes](https://github.com/SimonO2001/Studieteknik/blob/main/5.PNG)
