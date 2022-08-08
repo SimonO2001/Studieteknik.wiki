@@ -10,3 +10,5 @@ Markdown: [[Tutorial|https://www.markdowntutorial.com/]]
 * [Headers](https://github.com/SimonO2001/Studieteknik/wiki/Headers)
 
 * [Links](https://github.com/SimonO2001/Studieteknik/wiki/Links)
+
+* [Images](https://github.com/SimonO2001/Studieteknik/wiki/Images)
