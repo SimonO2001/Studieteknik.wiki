@@ -8,3 +8,5 @@ Markdown: [[Tutorial|https://www.markdowntutorial.com/]]
 * [Italics and Bold](https://github.com/SimonO2001/Studieteknik/wiki/Italics-and-Bold)
 
 * [Headers](https://github.com/SimonO2001/Studieteknik/wiki/Headers)
+
+* [Links](https://github.com/SimonO2001/Studieteknik/wiki/Links)
