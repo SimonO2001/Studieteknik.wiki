@@ -1,0 +1,1 @@
+![Paragraphs](https://github.com/SimonO2001/Studieteknik/blob/main/7.PNG)
