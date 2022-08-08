@@ -1,0 +1,1 @@
+![Headers](https://github.com/SimonO2001/Studieteknik/blob/main/2.PNG)
