@@ -12,3 +12,5 @@ Markdown: [[Tutorial|https://www.markdowntutorial.com/]]
 * [Links](https://github.com/SimonO2001/Studieteknik/wiki/Links)
 
 * [Images](https://github.com/SimonO2001/Studieteknik/wiki/Images)
+
+* [Blockquotes](https://github.com/SimonO2001/Studieteknik/wiki/Blockquotes)
