@@ -16,3 +16,5 @@ Markdown: [[Tutorial|https://www.markdowntutorial.com/]]
 * [Blockquotes](https://github.com/SimonO2001/Studieteknik/wiki/Blockquotes)
 
 * [Lists](https://github.com/SimonO2001/Studieteknik/wiki/Lists)
+
+* [Paragraphs](https://github.com/SimonO2001/Studieteknik/wiki/Paragraphs)
