@@ -22,8 +22,10 @@ Markdown: [[Tutorial|https://www.markdowntutorial.com/]]
 ### Softwareudviklingsmodel
 De tre scenarier
 
-* Jeg(eller firmaet) udvikler software til eget intern brug. Der anvendes kun en enkelt udvikler til formålet. **Vandfaldsmodellen**
+* Jeg(eller firmaet) udvikler software til eget intern brug. Der anvendes kun en enkelt udvikler til formålet. Her vil den bedste model at bruge være **Vandfaldsmodellen**
 
-* En stor gamingfirma skal udvikle et nyt spil til spillemarked som firmaet forventer at blive rigtigt populære. **Agile**
+* En stor gamingfirma skal udvikle et nyt spil til spillemarked som firmaet forventer at blive rigtigt populære. Her vil den bedste model at bruge være  **Agile**
 
-* Firmaet skal udvikle en app som en udvalgt gruppe af befolkning skal anvende. Firmaet afgøre selv design hvor brugerne bare selv må lære at bruge app’engennem en serie af vejledninger. (f.eks. itsLearningapplikation) **Agile**
+* Firmaet skal udvikle en app som en udvalgt gruppe af befolkning skal anvende. Firmaet afgøre selv design hvor brugerne bare selv må lære at bruge app’engennem en serie af vejledninger. (f.eks. itsLearningapplikation) Her er den bedste model at bruge være **Agile**
+
+* Kan man anvende nogle af agile værktøjer i dele af vandfaldmodellen? Hvis ja i hvilket værktøj fra agile syntes i er god at implementere i vandfaldmodellen og hvorhendi vandfaldmodellen?
