@@ -34,6 +34,8 @@ De tre scenarier
 
 ### Design UI
 
+[Usecase diagram](https://github.com/SimonO2001/Studieteknik/wiki/UseCase)
+
 [Wireframe for app](https://github.com/SimonO2001/Studieteknik/wiki/Wireframe)
 
 [Mockup for app](https://github.com/SimonO2001/Studieteknik/wiki/Mockup)
