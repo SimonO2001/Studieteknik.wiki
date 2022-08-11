@@ -1,0 +1,1 @@
+![](https://github.com/SimonO2001/Studieteknik/blob/main/useCase.png)
