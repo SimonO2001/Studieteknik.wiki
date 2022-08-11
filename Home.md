@@ -31,3 +31,7 @@ De tre scenarier
 * Kan man anvende nogle af agile værktøjer i dele af vandfaldmodellen? Hvis ja i hvilket værktøj fra agile syntes i er god at implementere i vandfaldmodellen og hvorhendi vandfaldmodellen?
 
 [My Burndown chart](https://github.com/users/SimonO2001/projects/1)
+
+### Design UI
+
+[Wireframe for app](https://github.com/SimonO2001/Studieteknik/wiki/Wireframe)
