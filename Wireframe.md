@@ -1,4 +1,4 @@
-#### **Wireframe**
+#### __Wireframe__
 
 * Helt basic og grundlæggende gengivelser af hvordan et færdig produkt eller funktion kan komme til at se ud. Helst __håndtegnet__, men hvis et software værktøj bruges, skal det stadig ser __håndtegnet__ ud.
 
