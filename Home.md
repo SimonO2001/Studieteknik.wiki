@@ -26,9 +26,9 @@ Softwareudviklingsmodeller
 
 ***
 
-[De tre scenarier](https://github.com/SimonO2001/Studieteknik/wiki/De-tre-scenarier)
+- [De tre scenarier](https://github.com/SimonO2001/Studieteknik/wiki/De-tre-scenarier)
 
-[My Burndown chart](https://github.com/users/SimonO2001/projects/1)
+- [My Burndown chart](https://github.com/users/SimonO2001/projects/1)
 
 
 
