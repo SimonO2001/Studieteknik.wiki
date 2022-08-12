@@ -4,7 +4,7 @@
 
 ***
 
-Markdown: [[Tutorial|https://www.markdowntutorial.com/]]
+__Markdown:__ [[Tutorial|https://www.markdowntutorial.com/]]
 
 * [Italics and Bold](https://github.com/SimonO2001/Studieteknik/wiki/Italics-and-Bold)
 
