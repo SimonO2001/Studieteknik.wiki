@@ -8,7 +8,7 @@
 
 ### V-Model
 
-* 
+* V-model er en udvidelse af vandfaldsmodellen. Det har en tilsvarende testfase for hver udviklingsfase. Derfor er der en tilknyttet testfase for hvert trin i udviklingscyklussen. Den tilsvarende testfase i udviklingsfasen planlægges parallelt. Denne model er også kendt som verifikations- og valideringsmodel.
 
 ![](https://github.com/SimonO2001/Studieteknik/blob/main/v-model.png)
 
