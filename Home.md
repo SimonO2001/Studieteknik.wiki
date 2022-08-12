@@ -42,8 +42,8 @@ __Markdown:__ [[Tutorial|https://www.markdowntutorial.com/]]
 
 ### Design UI
 
-[Usecase diagram](https://github.com/SimonO2001/Studieteknik/wiki/UseCase)
+- [Usecase diagram](https://github.com/SimonO2001/Studieteknik/wiki/UseCase)
 
-[Wireframe for app](https://github.com/SimonO2001/Studieteknik/wiki/Wireframe)
+- [Wireframe for app](https://github.com/SimonO2001/Studieteknik/wiki/Wireframe)
 
-[Mockup for app](https://github.com/SimonO2001/Studieteknik/wiki/Mockup)
+- [Mockup for app](https://github.com/SimonO2001/Studieteknik/wiki/Mockup)
