@@ -24,8 +24,6 @@ __Markdown:__ [[Tutorial|https://www.markdowntutorial.com/]]
 ### Softwareudviklingsmodeller
 - [Link til modeller](https://github.com/SimonO2001/Studieteknik/wiki/Softwareudviklingsmodeller)
 
-***
-
 - [De tre scenarier](https://github.com/SimonO2001/Studieteknik/wiki/De-tre-scenarier)
 
 
