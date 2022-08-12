@@ -15,4 +15,7 @@
 ***
 
 ### Agil
+
+[Principles behind the Agile Manifesto](https://github.com/SimonO2001/Studieteknik/wiki/Principles-behind-the-Agile-Manifesto)
+
 ![](https://github.com/SimonO2001/Studieteknik/blob/main/agil.png)
