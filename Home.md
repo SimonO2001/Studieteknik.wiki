@@ -20,7 +20,11 @@ Markdown: [[Tutorial|https://www.markdowntutorial.com/]]
 
 * [Paragraphs](https://github.com/SimonO2001/Studieteknik/wiki/Paragraphs)
 
+***
+
 Softwareudviklingsmodeller
+
+***
 
 [De tre scenarier](https://github.com/SimonO2001/Studieteknik/wiki/De-tre-scenarier)
 
