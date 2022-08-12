@@ -22,7 +22,7 @@ __Markdown:__ [[Tutorial|https://www.markdowntutorial.com/]]
 
 ***
 
-Softwareudviklingsmodeller
+[Softwareudviklingsmodeller](https://github.com/SimonO2001/Studieteknik/wiki/Softwareudviklingsmodeller)
 
 ***
 
